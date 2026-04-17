@@ -1,0 +1,15 @@
+{
+  "_comment": "Copy this file to config.json (same folder as main.py) and fill in your values.",
+
+  "resend_api_key":  "re_gPfyZZFR_D2g72fk1F3ZDsMJTwYwthcxN",
+  "from_address":    "briefing@yourdomain.com",
+  "recipients": [
+    "blevine1999@gmail.com",
+    "claudelevinethemachine@outlook.com"
+  ],
+
+  "test_mode": false,
+
+  "_note_resend": "The from_address must be a verified domain or email in your Resend dashboard.",
+  "_note_test":   "Set test_mode to true here, or pass --dry-run on the command line, to run without sending."
+}

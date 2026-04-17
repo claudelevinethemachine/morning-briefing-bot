@@ -1,0 +1,6 @@
+# Morning Briefing Bot — Python dependencies
+# Install: pip install -r requirements.txt
+
+yfinance>=0.2.36        # Stock and index price data (Yahoo Finance)
+feedparser>=6.0.10      # RSS feed parsing (news)
+requests>=2.31.0        # HTTP client (weather + Resend API)
